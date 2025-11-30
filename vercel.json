@@ -1,0 +1,20 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "devCommand": "vite",
+  "env": {
+    "VITE_SUPABASE_URL": "@vite_supabase_url",
+    "VITE_SUPABASE_ANON_KEY": "@vite_supabase_anon_key",
+    "VITE_MERCHANT_UPI": "@vite_merchant_upi",
+    "VITE_MERCHANT_NAME": "@vite_merchant_name",
+    "VITE_RESEND_API_KEY": "@vite_resend_api_key",
+    "VITE_MAILGUN_API_KEY": "@vite_mailgun_api_key",
+    "VITE_MAILGUN_DOMAIN": "@vite_mailgun_domain"
+  },
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}

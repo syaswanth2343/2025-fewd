@@ -1,0 +1,17 @@
+[build]
+command = "npm run build"
+publish = "dist"
+
+[[redirects]]
+from = "/*"
+to = "/index.html"
+status = 200
+
+[context.production.environment]
+VITE_SUPABASE_URL = ""
+VITE_SUPABASE_ANON_KEY = ""
+VITE_MERCHANT_UPI = ""
+VITE_MERCHANT_NAME = "Handloom Marketplace"
+VITE_RESEND_API_KEY = ""
+VITE_MAILGUN_API_KEY = ""
+VITE_MAILGUN_DOMAIN = ""
